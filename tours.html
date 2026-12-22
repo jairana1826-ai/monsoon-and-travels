@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tours</title>
+    <style>
+        body {
+            background-color: lightblue;
+            margin: 0;
+            padding-top: 90px;
+            box-sizing: border-box;
+        }
+        table {
+            margin: 0;
+            text-align: center;
+        }
+        .searchboxa {
+            position: fixed;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 580px;
+            height: 50px;
+            padding: 0 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            background-color: white;
+            color: black;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            margin: 0;
+        }
+        .menu {
+            border: none;
+            padding: 10px;
+            font-size: 19px;
+        }
+        .menulink {
+            color: rgb(160, 105, 34);
+            text-decoration: none;
+        }
+        .text {
+            text-align: center;
+            color: rgb(73, 49, 18);
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .cardlink {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        .pic {
+            border: 2px solid black;
+            height: 250px;
+            width: 220px;
+            border-radius: 20px;
+            overflow: hidden;
+            background-color: white;
+            margin: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .pic:hover {
+            transform: scale(1.10);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+        }
+        .pic img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            display: block;
+        }
+        .placename {
+            margin: 10px 0 0;
+            font-size: 18px;
+            font-weight: bold;
+            color: rgb(94, 66, 31);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <table class="searchboxa">
+        <tr>
+            <th class="menu"><a href="jai.html" class="menulink">Home</a></th>
+            <th class="menu"><a href="destinations.html" class="menulink">Destinations</a></th>
+            <th class="menu"><a href="tours.html" class="menulink">Tours</a></th>
+            <th class="menu"><a href="contact.html" class="menulink">Contact</a></th>
+        </tr>
+    </table>
+
+    <h1 class="text">Explore our tours</h1>
+    <p class="text">Handpicked international tour packages for your next adventure</p>
+
+    <div class="container">
+        <a href="italy.html" class="cardlink">
+            <div class="pic">
+                <img src="italy.jpg" alt="Italy">
+                <p class="placename">Italy⭐5 <br> For- $18999</p>
+            </div>
+        </a>
+
+        <a href="japan.html" class="cardlink">
+            <div class="pic">
+                <img src="japan.jpg" alt="Japan">
+                <p class="placename">Japan⭐4.7 <br> For- $12999</p>
+            </div>
+        </a>
+
+        <a href="paris.html" class="cardlink">
+            <div class="pic">
+                <img src="paris.jpg" alt="Paris">
+                <p class="placename">Paris⭐5 <br> For- $23090</p>
+            </div>
+        </a>
+
+        <a href="bali.html" class="cardlink">
+            <div class="pic">
+                <img src="bali.jpg" alt="Bali">
+                <p class="placename">Bali⭐5 <br> For- $17590</p>
+            </div>
+        </a>
+
+        <a href="abudhabi.html" class="cardlink">
+            <div class="pic">
+                <img src="abudhabi.jpg" alt="Abu Dhabi">
+                <p class="placename">Abu Dhabi⭐4.9 <br> For- $66000</p>
+            </div>
+        </a>
+
+        <a href="spain.html" class="cardlink">
+            <div class="pic">
+                <img src="spain.jpg" alt="Spain">
+                <p class="placename">Spain⭐4.8 <br> For- $76999</p>
+            </div>
+        </a>
+
+        <a href="edinburgh.html" class="cardlink">
+            <div class="pic">
+                <img src="edinburgh.jpg" alt="Edinburgh">
+                <p class="placename">Edinburgh⭐4.8 <br> For- $78999</p>
+            </div>
+        </a>
+
+        <a href="dubai.html" class="cardlink">
+            <div class="pic">
+                <img src="dubai.jpg" alt="Dubai">
+                <p class="placename">Dubai⭐5 <br> For- $77889</p>
+            </div>
+        </a>
+    </div>
+</body>
+</html>

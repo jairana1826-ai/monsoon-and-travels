@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations</title>
+    <style>
+        body {
+            background-color: lightblue;
+            margin: 0;
+            padding-top: 90px;
+            box-sizing: border-box;
+        }
+        .menu {
+            border: none;
+            color: antiquewhite;
+            padding: 10px;
+            font-size: 19px;
+        }
+        .menulink {
+            color: rgb(160, 105, 34);
+            text-decoration: none;
+        }
+        .searchbox {
+            margin: 10px;
+            text-align: center;
+        }
+        table {
+            margin: 0;
+            text-align: center;
+        }
+        .searchboxa {
+            position: fixed;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 580px;
+            height: 50px;
+            padding: 0 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            background-color: white;
+            color: black;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            margin: 0;
+        }
+        .text {
+            text-align: center;
+            color: rgb(73, 49, 18);
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        .cardlink {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        .pic {
+            border: 2px solid black;
+            height: 250px;
+            width: 220px;
+            border-radius: 20px;
+            overflow: hidden;
+            background-color: white;
+            margin: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .pic:hover {
+            transform: scale(1.10);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+        }
+        .pic img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+            display: block;
+        }
+        .placename {
+            margin: 10px 0 0;
+            font-size: 18px;
+            font-weight: bold;
+            color: rgb(94, 66, 31);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <table class="searchboxa">
+        <tr>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\jai.html" class="menulink">Home</a></th>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\destinations.html" class="menulink">Destinations</a></th>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\tours.html" class="menulink">Tours</a></th>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\contact.html" class="menulink">Contact</a></th>
+        </tr>
+    </table>
+
+    <h1 class="text">Explore our destinations</h1>
+    <p class="text">Find your next getaway across the globe</p>
+
+    <div class="container">
+        <a href="darjeelingdetails.html" class="cardlink">
+            <div class="pic">
+                <img src="darjeeling.jpg" alt="darjeeling">
+                <p class="placename">Darjeeling⭐5 <br> For- $2200</p>
+            </div>
+        </a>
+
+        <a href="udaipur details.html" class="cardlink">
+            <div class="pic">
+                <img src="images.jpg" alt="udaipur">
+                <p class="placename">Udaipur⭐5 <br> For- $1200</p>
+            </div>
+        </a>
+
+        <a href="varanasi details.html" class="cardlink">
+            <div class="pic">
+                <img src="varanasi.jpg" alt="varanasi">
+                <p class="placename">Varanasi⭐4.5 <br> For- $2300</p>
+            </div>
+        </a>
+
+        <a href="agradetails.html" class="cardlink">
+            <div class="pic">
+                <img src="taj.jpg" alt="agra">
+                <p class="placename">Agra⭐4 <br> For- $1750</p>
+            </div>
+        </a>
+
+        <a href="srinagar details.html" class="cardlink">
+            <div class="pic">
+                <img src="srinagar.jpg" alt="srinagar">
+                <p class="placename">Srinagar⭐5 <br> For- $6600</p>
+            </div>
+        </a>
+
+        <a href="meghalya details.html" class="cardlink">
+            <div class="pic">
+                <img src="meghalya.jpg" alt="meghalaya">
+                <p class="placename">Meghalaya⭐5 <br> For- $7690</p>
+            </div>
+        </a>
+
+        <a href="ldakh details.html" class="cardlink">
+            <div class="pic">
+                <img src="ladakh.jpg" alt="ladakh">
+                <p class="placename">Ladakh⭐4.9 <br> For- $7899</p>
+            </div>
+        </a>
+
+        <a href="munnar details.html" class="cardlink">
+            <div class="pic">
+                <img src="munnar.jpg" alt="munnar">
+                <p class="placename">Munnar⭐4.8 <br> For- $7788</p>
+            </div>
+        </a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Contact</title>
+    <style>
+        body {
+            background-color: burlywood;
+            margin: 0;
+            padding-top: 90px;
+            box-sizing: border-box;
+            overflow-y: scroll;
+        }
+        table {
+            margin: 0;
+            text-align: center;
+        }
+        .searchboxa {
+            position: fixed;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 580px;
+            height: 50px;
+            padding: 0 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            background-color: white;
+            color: black;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            z-index: 1000;
+            margin: 0;
+        }
+        .menu {
+            border: none;
+            color: antiquewhite;
+            padding: 10px;
+            font-size: 19px;
+        }
+        .menulink {
+            color: rgb(160, 105, 34);
+            text-decoration: none;
+        }
+        .box {
+            border: 2px solid black;
+            border-radius: 10px;
+            height: 500px;
+            width: 1100px;
+            margin: 0 auto;
+            background-color: bisque;
+        }
+        .h {
+            padding: 80px 100px 5px 100px;
+            margin: 0;
+            color: rgb(94, 66, 31);
+            font-size: 40px;
+            text-align: center;
+            padding: 20px 100px 9px 100px;
+            
+        }
+        .brand-sub {
+            padding: 0 100px 15px 100px;
+            margin: 0;
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 50px;
+            letter-spacing: 2px;
+            color: rgb(160, 105, 34);
+            text-align: center;
+
+        }
+        .form {
+            text-align: center;
+            font-size: 15px;
+            padding-right: 10px;
+        }
+        .forma {
+            text-align: center;
+            font-size: 15px;
+            padding-right: 10px;
+        }
+        #Mail {
+            width: 400px;
+            height: 25px;
+        }
+        #message {
+            width: 400px;
+            height: 120px;
+            vertical-align: top;
+        }
+        .submit-btn {
+            padding: 10px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            background-color: rgb(160, 105, 34);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <table class="searchboxa">
+        <tr>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\jai.html" class="menulink">Home</a></th>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\destinations.html" class="menulink">Destinations</a></th>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\tours.html" class="menulink">Tours</a></th>
+            <th class="menu"><a href="C:\Users\hp\C:\Users\hp\OneDrive\Documents\jai\\Documents\jai\contact.html" class="menulink">Contact</a></th>
+        </tr>
+    </table>
+
+    <div class="box">
+        <h1 class="h">Get In Touch</h1>
+        <p class="brand-sub">Monsoon & Travels</p>
+        <form onsubmit="return clearForm(event)">
+            <div class="form">
+                <label for="firstname">Firstname</label>
+                <input type="text" id="firstname" name="firstname" placeholder="" required>
+                <label for="Lastname">Lastname</label>
+                <input type="text" id="Lastname" name="Lastname" placeholder="" required>
+            </div><br>
+            <div class="forma">
+                <label for="Mail">Mail</label>
+                <input type="email" id="Mail" name="Mail" placeholder="" required>
+            </div><br>
+            <div class="form">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="" required></textarea>
+            </div><br>
+            <div class="form">
+                <button type="submit" class="submit-btn">Submit</button>
+            </div>
+        </form>
+    </div>
+
+   
+
+</body>
+</html>
